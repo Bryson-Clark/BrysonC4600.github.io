@@ -19,4 +19,4 @@ High School
 Phillip O Berry Academy of technology High School, Charlotte, NC
 Graduated in 2024
 
-------------------
+------------------------------------------------------------------------------------------------
