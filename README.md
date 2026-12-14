@@ -2,11 +2,26 @@
 
 <img width="473" height="552" alt="image" src="https://github.com/user-attachments/assets/04b5ff93-53fb-47aa-a79f-25e139226a81" />
 
+## About Me
+
 I am a Computer Science major with a concentration in Information Systems at Elizabeth City State University (ECSU). I am passionate about technology, web development, artificial intelligence, and user experience design. Through academic coursework, technical training programs, and hands-on work experience, I have continued to strengthen both my technical and professional skills while preparing for a career in technology.
+
+---
+
+### Education
+College
+Elizabeth City State University, Elizabeth City, NC
+Elizabeth City State University, Elizabeth City (ECSU), NC
+Enrolled 2024 - Current
+
+High School
+Phillip O Berry Academy of technology High School, Charlotte, NC
+Graduated in 2024
+
 
 ### What I've Done 
 
-- I am a technical support for faculty and students as an Instructional Support Technician with the Technology Education Department (TED).
+- I am a technical support for faculty and students as an Instructional Support Technician with the Technology Education Department (TED) at Elizabeth City State University (ECSU).
 - Troubleshoot hardware, software, and classroom technology issues.
 - Assist with lecture capture, video conferencing, and online collaboration platforms such as Zoom and Microsoft Teams.
 - Design and build websites using HTML, JavaScript, CSS, WordPress, and Figma.
