@@ -1,4 +1,4 @@
-## Personal Statement
+## About Bryson
 
 <img width="473" height="552" alt="image" src="https://github.com/user-attachments/assets/04b5ff93-53fb-47aa-a79f-25e139226a81" />
 
@@ -6,7 +6,7 @@ I am a Computer Science major with a concentration in Information Systems at Eli
 
 ### What I Do
 
-- Provide technical support for faculty and students as an Instructional Support Technician with the Technology Education Department (TED).
+- I am a technical support for faculty and students as an Instructional Support Technician with the Technology Education Department (TED).
 - Troubleshoot hardware, software, and classroom technology issues.
 - Assist with lecture capture, video conferencing, and online collaboration platforms such as Zoom and Microsoft Teams.
 - Design and build websites using HTML, JavaScript, CSS, WordPress, and Figma.
