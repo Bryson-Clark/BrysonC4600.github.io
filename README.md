@@ -1,192 +1,77 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+## Bryson Marcus Clark
 
-<title>Bryson Marcus Clark</title>
+<img width="473" height="552" alt="image" src="https://github.com/user-attachments/assets/04b5ff93-53fb-47aa-a79f-25e139226a81" />
 
-<style>
+## About Me
 
-body{
-    background: linear-gradient(135deg,#0a192f,#112240);
-    color:#e6f1ff;
-    font-family: Arial, sans-serif;
-    max-width:1000px;
-    margin:auto;
-    padding:25px;
-    line-height:1.6;
-}
+I am a Computer Science major with a concentration in Information Systems at Elizabeth City State University (ECSU). I am passionate about technology, web development, artificial intelligence, and user experience design. Through academic coursework, technical training programs, and hands-on work experience, I have continued to strengthen both my technical and professional skills while preparing for a career in technology.
 
-.container{
-    background-color:#172a45;
-    border-radius:15px;
-    padding:30px;
-    box-shadow:0 0 20px rgba(0,0,0,.4);
-}
+---
 
-h1{
-    text-align:center;
-    color:#64ffda;
-}
+### Education
+College
+Elizabeth City State University, Elizabeth City, NC
+Elizabeth City State University, Elizabeth City (ECSU), NC
+Enrolled 2024 - Current
 
-h2,h3{
-    color:#64ffda;
-}
+High School
+Phillip O Berry Academy of technology High School, Charlotte, NC
+Graduated in 2024
 
-img{
-    display:block;
-    margin:auto;
-    width:250px;
-    border-radius:15px;
-    border:4px solid #64ffda;
-}
 
-.section{
-    background:#233554;
-    margin:25px 0;
-    padding:20px;
-    border-radius:10px;
-}
+### What I've Done 
 
-ul{
-    padding-left:25px;
-}
+- I am a technical support for faculty and students as an Instructional Support Technician with the Technology Education Department (TED) at Elizabeth City State University (ECSU).
+- Troubleshoot hardware, software, and classroom technology issues.
+- Assist with lecture capture, video conferencing, and online collaboration platforms such as Zoom and Microsoft Teams.
+- Design and build websites using HTML, JavaScript, CSS, WordPress, and Figma.
+- Continuously learn new technologies and industry best practices through independent study and professional development programs.
 
-li{
-    margin-bottom:10px;
-}
+### Technical Experience
 
-a{
-    color:#64ffda;
-    text-decoration:none;
-}
+My experience comes from a combination of coursework, employment, and technical programs, including:
 
-a:hover{
-    color:white;
-}
+- Technology Education Department (TED) at ECSU
+- SGX3 Artificial Intelligence Program
+- CodePath Web Development 101
+- Code2College Python Programming Bootcamp
+- ECSU Website Redesign and Content Migration Project
 
-</style>
-</head>
+These opportunities have allowed me to develop skills in:
 
-<body>
+- Web Development
+- Programming
+- Technical Support
+- Website Design
+- User Experience (UI/UX)
+- Artificial Intelligence Fundamentals
+- Information Systems
 
-<div class="container">
+### Leadership and Involvement
 
-    <h1>Bryson Marcus Clark</h1>
+Outside of academics and technology, I enjoy being involved on campus and contributing to my community.
 
-    <img src="images/profile.jpg" alt="Bryson Clark">
+- Member of the National Society of Black Engineers (NSBE)
+- Co-founder of an on-campus skateboarding club
+- Student Engagement and Student Affairs participant
+- Former JROTC member with leadership and teamwork experience
+- Toastmasters participant with certification in public speaking
 
-    <div class="section">
-        <h2>About Me</h2>
+### Career Goals
 
-        <p>
-            I am a Computer Science major with a concentration in Information Systems
-            at Elizabeth City State University (ECSU). I am passionate about technology,
-            web development, artificial intelligence, and user experience design.
-            Through academic coursework, technical training programs, and hands-on work
-            experience, I have continued to strengthen both my technical and professional
-            skills while preparing for a career in technology.
-        </p>
-    </div>
+I am currently seeking internship and professional development opportunities that will allow me to gain real-world experience and continue growing as a technology professional.
 
-    <div class="section">
-        <h2>Education</h2>
+My goals:
 
-        <h3>College</h3>
+- Expand my software and web development skills
+- Gain experience working on collaborative technology projects
+- Learn from industry professionals
+- Contribute to innovative solutions that improve the user experience
+- Build a successful career in technology while continuing to learn and adapt to new advancements in the field
 
-        <p>
-            Elizabeth City State University (ECSU)<br>
-            Elizabeth City, NC<br>
-            2024 - Current
-        </p>
+---
+## Links
 
-        <h3>High School</h3>
+Resume ->  https://docs.google.com/document/d/1uTRfC8IEwtMRirlzQF2NWTXJSz_GgA6-1iUBergCbhk/edit?usp=sharing
 
-        <p>
-            Phillip O Berry Academy of Technology High School<br>
-            Charlotte, NC<br>
-            Graduated 2024
-        </p>
-    </div>
-
-    <div class="section">
-        <h2>What I've Done</h2>
-
-        <ul>
-            <li>Technical support for faculty and students as an Instructional Support Technician with TED.</li>
-            <li>Troubleshoot hardware, software, and classroom technology issues.</li>
-            <li>Assist with Zoom, Microsoft Teams, and online collaboration platforms.</li>
-            <li>Design and build websites using HTML, JavaScript, CSS, WordPress, and Figma.</li>
-            <li>Continuously learn new technologies and industry best practices.</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Technical Experience</h2>
-
-        <ul>
-            <li>Technology Education Department (TED)</li>
-            <li>SGX3 Artificial Intelligence Program</li>
-            <li>CodePath Web Development 101</li>
-            <li>Code2College Python Programming Bootcamp</li>
-            <li>ECSU Website Redesign and Content Migration Project</li>
-        </ul>
-
-        <h3>Skills Developed</h3>
-
-        <ul>
-            <li>Web Development</li>
-            <li>Programming</li>
-            <li>Technical Support</li>
-            <li>Website Design</li>
-            <li>User Experience (UI/UX)</li>
-            <li>Artificial Intelligence Fundamentals</li>
-            <li>Information Systems</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Leadership and Involvement</h2>
-
-        <ul>
-            <li>National Society of Black Engineers (NSBE)</li>
-            <li>Co-founder of an on-campus skateboarding club</li>
-            <li>Student Engagement and Student Affairs participant</li>
-            <li>Former JROTC member</li>
-            <li>Toastmasters participant</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Career Goals</h2>
-
-        <ul>
-            <li>Expand my software and web development skills.</li>
-            <li>Gain experience working on collaborative technology projects.</li>
-            <li>Learn from industry professionals.</li>
-            <li>Contribute to innovative solutions.</li>
-            <li>Build a successful technology career.</li>
-        </ul>
-    </div>
-
-    <div class="section">
-        <h2>Links</h2>
-
-        <p>
-            <strong>Resume:</strong><br>
-            <a href="YOUR_RESUME_LINK">View Resume</a>
-        </p>
-
-        <p>
-            <strong>LinkedIn:</strong><br>
-            <a href="https://www.linkedin.com/in/bryson-clark-20659a255/">
-                LinkedIn Profile
-            </a>
-        </p>
-    </div>
-
-</div>
-
-</body>
-</html>
+Linked In ->  https://www.linkedin.com/in/bryson-clark-20659a255/
