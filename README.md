@@ -53,3 +53,10 @@ My goals:
 - Learn from industry professionals
 - Contribute to innovative solutions that improve the user experience
 - Build a successful career in technology while continuing to learn and adapt to new advancements in the field
+
+---
+## Links
+
+Resume ->  https://docs.google.com/document/d/1uTRfC8IEwtMRirlzQF2NWTXJSz_GgA6-1iUBergCbhk/edit?usp=sharing
+
+Linked In ->  https://www.linkedin.com/in/bryson-clark-20659a255/
