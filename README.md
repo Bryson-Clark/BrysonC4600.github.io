@@ -1,4 +1,4 @@
-## About Bryson
+## Bryson Marcus Clark
 
 <img width="473" height="552" alt="image" src="https://github.com/user-attachments/assets/04b5ff93-53fb-47aa-a79f-25e139226a81" />
 
