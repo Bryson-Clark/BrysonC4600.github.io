@@ -2,6 +2,8 @@
 
 ## Charlotte, North Carolina
 
+<img width="473" height="552" alt="image" src="https://github.com/user-attachments/assets/04b5ff93-53fb-47aa-a79f-25e139226a81" />
+
 ## bclark065@students.ecsu.edu
 
 ---
